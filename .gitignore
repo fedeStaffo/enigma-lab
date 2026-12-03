@@ -1,0 +1,14 @@
+# Segreti
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Dati locali ed esiti delle prove
+dati/
+log/
+
+# Sistema
+.DS_Store
